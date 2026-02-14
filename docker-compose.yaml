@@ -1,0 +1,7 @@
+services:
+  doug:
+    container_name: doug-spammer
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
